@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Tadese Dadi Wami 👋
 
-<!--
-**TadeseWami/TadeseWami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm studying mobile app development and building web and mobile projects.
 
-Here are some ideas to get you started:
+##  Tools
+JavaScript · Java · React Native · Expo · Node.js · Express · MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projects
+- [HouseRent](https://github.com/TadeseWami/houserent): house rental project
+- [BunaLens](https://github.com/Newaznezif/BunaLens): mobile app I contribute to
+- [Food Delivery](https://github.com/TadeseWami/Food-Delivery): food delivery project
+- [QuickShow](https://github.com/TadeseWami/QUICKSHOW)
+- [My Portfolio](https://github.com/TadeseWami/my-portifolio)
+
+## JavaScript Practice
+- [Fetch API](https://github.com/TadeseWami/javascript-fetch-api)
+- [Async Programming](https://github.com/TadeseWami/javascript-async-programming)
+- [Events](https://github.com/TadeseWami/javascript-events)
